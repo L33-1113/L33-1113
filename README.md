@@ -1,4 +1,4 @@
-## Hi there 👋
+Hi
 
 <!--
 **L33-1113/L33-1113** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
